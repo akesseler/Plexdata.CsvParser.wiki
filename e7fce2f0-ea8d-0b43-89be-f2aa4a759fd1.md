@@ -1,0 +1,43 @@
+# TypeConverter Methods
+ 
+
+The <a href="3fcfdeb5-6039-10ff-d58e-97f1a6642a6e">TypeConverter</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="eb9b72b0-f6ea-f719-b0a0-22878b563467">AsBoolean</a></td><td>
+This method converts given value into an object representing a Boolean type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="142ca278-f8e4-de9c-d24b-5e5271c45465">AsCharacter</a></td><td>
+This method converts given value into an object representing a Character type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="eb505eb9-6c28-efac-f3d9-a5c99da64788">AsDateTime</a></td><td>
+This method converts given value into an object representing a Date/Time type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="485e5a80-2d13-3f8c-2639-6c04e715223b">AsDecimal</a></td><td>
+This method converts given value into an object representing a Decimal type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="1da0f6a8-3984-fe5f-c3c4-9306335c0d4b">AsDouble</a></td><td>
+This method converts given value into an object representing a Double type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="c4f25d49-ec6e-dbfd-3c3a-594e8ad32d5e">AsSingle</a></td><td>
+This method converts given value into an object representing a Single type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="dc72d8d3-c1bb-535a-3007-1bd2b098a4d3">AsSInt16</a></td><td>
+This method converts given value into an object representing a Signed Short type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="f152bdb8-9825-5fcd-61f3-896c80755f99">AsSInt32</a></td><td>
+This method converts given value into an object representing a Signed Integer type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="41859bec-c5c0-ef36-a092-27594764e373">AsSInt64</a></td><td>
+This method converts given value into an object representing a Signed Long type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="9ce15eed-027e-436f-f82e-f6fe50567253">AsSInt8</a></td><td>
+This method converts given value into an object representing a Signed Byte type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="ff44dd43-98a5-f484-f951-2f522d392c26">AsString</a></td><td>
+This method converts given value into an object representing a String type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="66048e60-2805-eaed-4fba-cfaad6bd2d21">AsUInt16</a></td><td>
+This method converts given value into an object representing a Unsigned Short type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="25f4891f-4ffe-1a05-5834-57a1694ff732">AsUInt32</a></td><td>
+This method converts given value into an object representing a Unsigned Integer type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="9cca32aa-7eff-ed86-b202-df44a412a9c6">AsUInt64</a></td><td>
+This method converts given value into an object representing a Unsigned Long type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="b30bfc12-c611-bfcf-f92d-f57fe93adb70">AsUInt8</a></td><td>
+This method converts given value into an object representing a Unsigned Byte type.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="e404afa8-8d77-6935-77a6-c1f43cf1a0ab">GetFalseMapping</a></td><td>
+This method tries to get the 'False' value mapping from given mapping instance.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="8e730d88-1034-274b-d43a-bed5219d15eb">GetFalseMappings</a></td><td>
+This method tries to get the list of 'False' value mappings from given mapping instance.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="33053d6e-a0c3-f991-7afc-0cd33e2efe4b">GetNullMapping</a></td><td>
+This method tries to get the 'Null' value mapping from given mapping instance.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="80e1a5be-ed5f-7e5e-df18-7229b7546052">GetNullMappings</a></td><td>
+This method tries to get the list of 'Null' value mappings from given mapping instance.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="a4543c73-ac76-2f90-2e66-f8e72e22f3e1">GetTrueMapping</a></td><td>
+This method tries to get the 'True' value mapping from given mapping instance.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="0e65c836-ddd6-5e1e-ba09-1dd1e0231e2b">GetTrueMappings</a></td><td>
+This method tries to get the list of 'True' value mappings from given mapping instance.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")![Static member](media/static.gif "Static member")</td><td><a href="17152dce-94e3-49d6-9654-b9c4b412c01e">IntoObject</a></td><td>
+This method converts given value into its type-safe object representation.</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")![Static member](media/static.gif "Static member")</td><td><a href="0adc4086-5833-22db-d7ff-258a2faf5517">IntoString</a></td><td>
+The method tries to convert given 'value' into its string representation.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="6ade2762-fc86-c076-5af8-6ca1226f1eff">IsFalseString</a></td><td>
+This method check if given value is included in the list of 'False' values available within given CSV mappings.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="e3f344cb-b659-e990-27c3-2f44c8bc213a">IsNullable</a></td><td>
+This method determines whether given type is of type Nullable.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="9aef83f7-69e3-aacc-7a0e-f39194d9c148">IsNullString</a></td><td>
+This method check if given value is included in the list of 'Null' values available within given CSV mappings.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="742f3be0-4fa4-c4fb-3e49-0866f379a07c">IsTrueString</a></td><td>
+This method check if given value is included in the list of 'True' values available within given CSV mappings.</td></tr><tr><td>![Private method](media/privmethod.gif "Private method")![Static member](media/static.gif "Static member")</td><td><a href="aab89d7a-9e19-6c7f-d505-3a20b28d0e6f">ToString</a></td><td>
+This method converts given Boolean value into its string representation.</td></tr></table>&nbsp;
+<a href="#typeconverter-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="3fcfdeb5-6039-10ff-d58e-97f1a6642a6e">TypeConverter Class</a><br /><a href="b4d1cf18-c945-10e1-9b4d-a8f6ced52e15">Plexdata.CsvParser.Internals Namespace</a><br />

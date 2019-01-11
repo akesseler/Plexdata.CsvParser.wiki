@@ -1,0 +1,26 @@
+# CsvSettings.culture Field
+ 
+
+The culture information to be used to read or write a CSV file.
+
+**Namespace:**&nbsp;<a href="a96e96fc-c59f-7a7e-307d-954b63f41876">Plexdata.CsvParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.CsvParser.NET (in Plexdata.CsvParser.NET.dll) Version: 1.0.1.0 (1.0.1.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+private CultureInfo culture
+```
+
+
+#### Field Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/kx54z3k7" target="_blank">CultureInfo</a>
+
+## Remarks
+The field is initialized with current UI culture.
+
+## See Also
+
+
+#### Reference
+<a href="8b4d0c00-b4f0-f233-b464-dc220635c16b">CsvSettings Class</a><br /><a href="a96e96fc-c59f-7a7e-307d-954b63f41876">Plexdata.CsvParser.Processors Namespace</a><br />
