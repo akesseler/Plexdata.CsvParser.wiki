@@ -3,7 +3,7 @@
 
 Gets or sets the descriptor representing a 'Null' value which should occur in an exported CSV file instead of an empty string.
 
-**Namespace:**&nbsp;<a href="a96e96fc-c59f-7a7e-307d-954b63f41876">Plexdata.CsvParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.CsvParser.NET (in Plexdata.CsvParser.NET.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="a96e96fc-c59f-7a7e-307d-954b63f41876">Plexdata.CsvParser.Processors</a><br />**Assembly:**&nbsp;Plexdata.CsvParser.NET (in Plexdata.CsvParser.NET.dll) Version: 1.0.2.0 (1.0.2)
 
 ## Syntax
 
