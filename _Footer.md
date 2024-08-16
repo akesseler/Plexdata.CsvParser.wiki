@@ -1,4 +1,5 @@
 ﻿Plexdata.CsvParser.NET
 
 
-<p><a href='http://www.plexdata.de/' target='_blank'>Copyright &#169; 2022 - plexdata.de</a></p>
+<p><a href='http://www.plexdata.de/' target='_blank'>Copyright &#169; 2024 - plexdata.de</a></p>
+
